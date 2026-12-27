@@ -1,44 +1,47 @@
-# Hola, soy Wilmer Prada 👋
+# Hi, I'm Wilmer Prada 👋
 
-## Desarrollador Python · Backend y full stack · Madrid, España
+## Python Developer · Backend & Full Stack · Madrid
 
-Desarrollador especializado en **Python** para aplicaciones web y plataformas con datos: APIs, lógica de servidor, bases de datos y automatización. Combino esa especialidad con experiencia en WordPress, administración TIC y docencia en informática, lo que me da una visión completa: del backend a la puesta en producción y el soporte.
+Developer specialized in **Python** for web applications and data-driven platforms: APIs, server-side logic, databases and automation. I combine that specialty with experience in WordPress, ICT administration and computer science teaching, which gives me a complete view: from the backend to deployment and support.
 
-## 🐍 Especialidad: Python
+## 🐍 Specialty: Python
 
-- **Flask y FastAPI** — aplicaciones web y APIs REST con rutas, plantillas Jinja2 y validación
-- **SQLite y bases de datos** — modelado de datos, consultas y plataformas de gestión (CRUD completo)
-- **Backend y full stack** — formularios que procesan datos, filtros, calculadoras, paneles y lógica de negocio
-- **Automatización y scripting** con Python para tareas y procesos
+- **Flask & FastAPI** — web applications and REST APIs with routing, Jinja2 templates and validation
+- **SQLite & databases** — data modeling, queries and management platforms (full CRUD)
+- **Backend & full stack** — data-processing forms, filters, calculators, dashboards and business logic
+- **Automation & scripting** with Python for tasks and processes
 
-## 🚀 Proyectos destacados
+## 🚀 Featured projects
 
-- 🐍 **[proyectos-python](https://github.com/WilmerPrada/proyectos-python)** — mi trabajo principal: aplicaciones completas con Python (Flask y FastAPI), plataformas con base de datos y APIs, publicadas a diario
-- 🎨 **[disenos-web](https://github.com/WilmerPrada/disenos-web)** — escaparate visual de mis diseños y plataformas
-- 🌐 **[proyectos-web](https://github.com/WilmerPrada/proyectos-web)** — sitios complementarios con HTML, CSS y JavaScript
+- 🐍 **[proyectos-python](https://github.com/WilmerPrada/proyectos-python)** — my main work: complete Python applications (Flask & FastAPI), database platforms and APIs, published daily
+- 📚 **[biblioteca-python](https://github.com/WilmerPrada/biblioteca-python)** — a Python code library: runnable, commented examples with an explanation of every topic
+- 🎓 **[cursos-programacion](https://github.com/WilmerPrada/cursos-programacion)** — step-by-step programming courses: Python, web and databases
+- 📰 **[noticias-programacion](https://github.com/WilmerPrada/noticias-programacion)** — daily programming news, with a focus on Python
+- 🎨 **[disenos-web](https://github.com/WilmerPrada/disenos-web)** — visual showcase of my designs and platforms
+- 🌐 **[proyectos-web](https://github.com/WilmerPrada/proyectos-web)** — complementary sites with HTML, CSS and JavaScript
 
-Cada día publico nuevos proyectos: la mayoría con Python, incluidas plataformas cortas con base de datos, todo con diseño profesional y código ordenado en carpetas.
+I publish new projects every day: mostly Python, including short database platforms, all with professional design and well-organized code.
 
-## 🛠️ Tecnologías
+## 🛠️ Tech stack
 
-**Python** · Flask · FastAPI · SQLite · APIs REST · Jinja2 · Bootstrap · JavaScript · HTML · CSS · WordPress · Java · Moodle · GNU/Linux
+**Python** · Flask · FastAPI · SQLite · REST APIs · Jinja2 · Bootstrap · JavaScript · HTML · CSS · WordPress · Java · Moodle · GNU/Linux
 
-También cuento con formación en seguridad informática, experiencia de usuario y fundamentos de Azure.
+I also have training in computer security, user experience and Azure fundamentals.
 
-## 🎓 Trayectoria
+## 🎓 Background
 
-- Licenciado en Educación, mención Informática, por la Universidad de Carabobo
-- Coordinador de informática, programador y soporte técnico de plataformas y páginas web
-- Gestión, mantenimiento y mejora de sitios WordPress
-- Docente de informática y competencias digitales
-- Formación continua en tecnología, incluida programación con Arduino y placas robóticas
+- Bachelor's degree in Education, Computer Science major, from Universidad de Carabobo
+- ICT coordinator, programmer and technical support for platforms and websites
+- WordPress site management, maintenance and improvement
+- Computer science and digital skills teacher
+- Ongoing technology training, including Arduino and robotics boards programming
 
-## 📍 Actualmente
+## 📍 Currently
 
-Estoy centrado en desarrollo **Python backend y full stack** —APIs, plataformas con datos y automatización— y abierto a oportunidades profesionales en **Madrid y en remoto**.
+I'm focused on **Python backend & full stack** development — APIs, data platforms and automation — and open to professional opportunities in **Madrid and remote**.
 
-Puedes contactar conmigo a través de GitHub.
+You can reach me through GitHub.
 
 ---
 
-© 2026 Wilmer Prada. Todos los derechos reservados.
+© 2026 Wilmer Prada. All rights reserved.
