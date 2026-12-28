@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://github.com/WilmerPrada.png?size=240" alt="Wilmer Prada" width="140" />
-
 <img src="./banner.svg" alt="Wilmer Prada — Python Developer and Web Designer based in Madrid" width="100%" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-WilmerPrada-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/WilmerPrada)
