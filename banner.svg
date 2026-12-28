@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Wilmer Prada — Python Developer and Web Designer based in Madrid">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#0b2a4a"/>
+      <stop offset="1" stop-color="#0e7c86"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#3fb950"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <circle cx="1060" cy="-40" r="180" fill="#58a6ff" opacity="0.16"/>
+  <circle cx="1140" cy="290" r="140" fill="#3fb950" opacity="0.14"/>
+  <circle cx="70" cy="300" r="110" fill="#58a6ff" opacity="0.10"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="92" font-size="26" letter-spacing="6" fill="#7ee787">&lt;/&gt;  HELLO, I AM</text>
+    <text x="600" y="168" font-size="72" font-weight="700" letter-spacing="2" fill="#ffffff">WILMER PRADA</text>
+    <rect x="430" y="192" width="340" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="600" y="242" font-size="30" font-weight="600" fill="#dbeafe">Python Developer &amp; Web Designer</text>
+    <text x="600" y="284" font-size="21" fill="#a5d6ff">APIs  ·  Databases  ·  Automation  ·  Madrid, Spain</text>
+  </g>
+</svg>
