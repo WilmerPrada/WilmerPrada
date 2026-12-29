@@ -23,7 +23,10 @@ Developer specialized in **Python** for web applications and data-driven platfor
 - **Backend & full stack** — data-processing forms, filters, calculators, dashboards and business logic
 - **Automation & scripting** with Python for tasks and processes
 
-## 🚀 Featured projects
+## 🚀 Featured projects  
+
+- 🎙️ **[Waveform Podcast Studio](https://wilmerprada.github.io/proyectos-web/2026-12-29-1-waveform-podcast-studio/)** — podcast studio website · [▶ Live demo](https://wilmerprada.github.io/proyectos-web/2026-12-29-1-waveform-podcast-studio/)
+
 
 - 🐍 **[proyectos-python](https://github.com/WilmerPrada/proyectos-python)** — my main work: complete Python applications (Flask & FastAPI), database platforms and APIs, published daily
 - 📚 **[biblioteca-python](https://github.com/WilmerPrada/biblioteca-python)** — a Python code library: runnable, commented examples with an explanation of every topic
