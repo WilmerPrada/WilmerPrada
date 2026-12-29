@@ -4,6 +4,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-WilmerPrada-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/WilmerPrada)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Wilmer%20Prada-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wilmer-prada)
+[![Website](https://img.shields.io/badge/Website-Portfolio-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://wilmerprada.github.io/)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-disenos--web-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://wilmerprada.github.io/disenos-web/)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-proyectos--web-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://wilmerprada.github.io/proyectos-web/)
 
