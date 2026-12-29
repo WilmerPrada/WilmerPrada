@@ -67,3 +67,4 @@ I'm focused on **Python backend & full stack** development — APIs, data platfo
 - 💻 GitHub: [github.com/WilmerPrada](https://github.com/WilmerPrada)
 - 🎨 Live showcase: [wilmerprada.github.io/disenos-web](https://wilmerprada.github.io/disenos-web/)
 - 🌐 Live websites: [wilmerprada.github.io/proyectos-web](https://wilmerprada.github.io/proyectos-web/)
+- 🌐 Website / Portfolio: [wilmerprada.github.io](https://wilmerprada.github.io/)
