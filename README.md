@@ -2,11 +2,11 @@
 
 <img src="./banner.svg" alt="Wilmer Prada — Python Developer and Web Designer based in Madrid" width="100%" />
 
-<a href="https://github.com/WilmerPrada"><img src="https://img.shields.io/badge/GitHub-WilmerPrada-181717?style=flat&labelColor=0F172A&logo=github&logoColor=white" alt="GitHub" height="32" /></a>
-<a href="https://www.linkedin.com/in/wilmer-prada"><img src="https://img.shields.io/badge/LinkedIn-Wilmer%20Prada-0A66C2?style=flat&labelColor=0F172A&logo=linkedin&logoColor=white" alt="LinkedIn" height="32" /></a>
-<a href="https://wilmerprada.github.io/"><img src="https://img.shields.io/badge/Website-Portfolio-2EA44F?style=flat&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Website" height="32" /></a>
-<a href="https://wilmerprada.github.io/disenos-web/"><img src="https://img.shields.io/badge/Live%20Demo-disenos--web-2EA44F?style=flat&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Live Demo disenos-web" height="32" /></a>
-<a href="https://wilmerprada.github.io/proyectos-web/"><img src="https://img.shields.io/badge/Live%20Demo-proyectos--web-2EA44F?style=flat&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Live Demo proyectos-web" height="32" /></a>
+<a href="https://github.com/WilmerPrada"><img src="https://img.shields.io/badge/GitHub-WilmerPrada-181717?style=for-the-badge&labelColor=0F172A&logo=github&logoColor=white" alt="GitHub" height="38" /></a>
+<a href="https://www.linkedin.com/in/wilmer-prada"><img src="https://img.shields.io/badge/LinkedIn-Wilmer%20Prada-0A66C2?style=for-the-badge&labelColor=0F172A&logo=linkedin&logoColor=white" alt="LinkedIn" height="38" /></a>
+<a href="https://wilmerprada.github.io/"><img src="https://img.shields.io/badge/Website-Portfolio-2EA44F?style=for-the-badge&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Website" height="38" /></a>
+<a href="https://wilmerprada.github.io/disenos-web/"><img src="https://img.shields.io/badge/Live%20Demo-disenos--web-2EA44F?style=for-the-badge&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Live Demo disenos-web" height="38" /></a>
+<a href="https://wilmerprada.github.io/proyectos-web/"><img src="https://img.shields.io/badge/Live%20Demo-proyectos--web-2EA44F?style=for-the-badge&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Live Demo proyectos-web" height="38" /></a>
 
 </div>
 
