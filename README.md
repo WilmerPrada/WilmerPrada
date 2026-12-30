@@ -2,11 +2,11 @@
 
 <img src="./banner.svg" alt="Wilmer Prada — Python Developer and Web Designer based in Madrid" width="100%" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-WilmerPrada-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/WilmerPrada)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wilmer%20Prada-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wilmer-prada)
-[![Website](https://img.shields.io/badge/Website-Portfolio-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://wilmerprada.github.io/)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-disenos--web-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://wilmerprada.github.io/disenos-web/)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-proyectos--web-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://wilmerprada.github.io/proyectos-web/)
+<a href="https://github.com/WilmerPrada"><img src="https://img.shields.io/badge/GitHub-WilmerPrada-181717?style=flat&labelColor=0F172A&logo=github&logoColor=white" alt="GitHub" height="32" /></a>
+<a href="https://www.linkedin.com/in/wilmer-prada"><img src="https://img.shields.io/badge/LinkedIn-Wilmer%20Prada-0A66C2?style=flat&labelColor=0F172A&logo=linkedin&logoColor=white" alt="LinkedIn" height="32" /></a>
+<a href="https://wilmerprada.github.io/"><img src="https://img.shields.io/badge/Website-Portfolio-2EA44F?style=flat&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Website" height="32" /></a>
+<a href="https://wilmerprada.github.io/disenos-web/"><img src="https://img.shields.io/badge/Live%20Demo-disenos--web-2EA44F?style=flat&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Live Demo disenos-web" height="32" /></a>
+<a href="https://wilmerprada.github.io/proyectos-web/"><img src="https://img.shields.io/badge/Live%20Demo-proyectos--web-2EA44F?style=flat&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Live Demo proyectos-web" height="32" /></a>
 
 </div>
 
@@ -26,10 +26,10 @@ Developer specialized in **Python** for web applications and data-driven platfor
   <img src="./taskflow-banner.svg" alt="Star project: TaskFlow API — Python, FastAPI, SQLite and automated tests" width="100%" />
 </a>
 
-[![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-30-taskflow-api)
-[![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-30-taskflow-api)
-[![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-30-taskflow-api)
-[![Tests](https://img.shields.io/badge/Tests-pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-30-taskflow-api)
+<a href="https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-30-taskflow-api"><img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat&labelColor=0F172A&logo=python&logoColor=white" alt="Python" height="32" /></a>
+<a href="https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-30-taskflow-api"><img src="https://img.shields.io/badge/FastAPI-API-009688?style=flat&labelColor=0F172A&logo=fastapi&logoColor=white" alt="FastAPI" height="32" /></a>
+<a href="https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-30-taskflow-api"><img src="https://img.shields.io/badge/SQLite-Database-003B57?style=flat&labelColor=0F172A&logo=sqlite&logoColor=white" alt="SQLite" height="32" /></a>
+<a href="https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-30-taskflow-api"><img src="https://img.shields.io/badge/Tests-pytest-0A9EDC?style=flat&labelColor=0F172A&logo=pytest&logoColor=white" alt="Tests" height="32" /></a>
 
 ### [⭐ TaskFlow API](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-30-taskflow-api)
 
@@ -45,7 +45,7 @@ Developer specialized in **Python** for web applications and data-driven platfor
 
 <div align="center">
 
-[![View the project](https://img.shields.io/badge/%E2%96%B6%20View%20the%20project-TaskFlow%20API-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-30-taskflow-api)
+<a href="https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-30-taskflow-api"><img src="https://img.shields.io/badge/%E2%96%B6%20View%20the%20project-TaskFlow%20API-2EA44F?style=flat&labelColor=0F172A&logo=github&logoColor=white" alt="View the project" height="32" /></a>
 
 </div>
 
@@ -73,15 +73,19 @@ I publish new projects every day: mostly Python, including short database platfo
 
 ## 🛠️ Tech stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+<div align="left">
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" height="26" />
+<img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" alt="Flask" height="26" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" height="26" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQLite" height="26" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" height="26" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" height="26" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3" height="26" />
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" alt="Bootstrap" height="26" />
+<img src="https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white" alt="WordPress" height="26" />
+
+</div>
 
 **Python** · Flask · FastAPI · SQLite · REST APIs · Jinja2 · Bootstrap · JavaScript · HTML · CSS · WordPress
 
