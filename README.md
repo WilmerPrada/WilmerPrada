@@ -91,6 +91,20 @@ I publish new projects every day: mostly Python, including short database platfo
 
 I also have training in computer security, user experience and Azure fundamentals.
 
+## 🧰 My favorite tools and technologies
+
+The tools I reach for most often to build, test and ship web applications:
+
+| Area | Favorite tools & technologies | What I use them for |
+| :--- | :--- | :--- |
+| **Backend & APIs** | <img src="https://skillicons.dev/icons?i=python" width="32" alt="Python" /> **Python** &nbsp; <img src="https://skillicons.dev/icons?i=flask" width="32" alt="Flask" /> **Flask** &nbsp; <img src="https://skillicons.dev/icons?i=fastapi" width="32" alt="FastAPI" /> **FastAPI** | Web applications, REST APIs, server-side logic and automation |
+| **Frontend & templates** | <img src="https://skillicons.dev/icons?i=html" width="32" alt="HTML5" /> **HTML5** &nbsp; <img src="https://skillicons.dev/icons?i=css" width="32" alt="CSS3" /> **CSS3** &nbsp; <img src="https://skillicons.dev/icons?i=js" width="32" alt="JavaScript" /> **JavaScript** &nbsp; <img src="https://skillicons.dev/icons?i=bootstrap" width="32" alt="Bootstrap" /> **Bootstrap** &nbsp; 🧩 **Jinja2** | Responsive interfaces, dashboards and server-rendered pages |
+| **Data** | <img src="https://skillicons.dev/icons?i=sqlite" width="32" alt="SQLite" /> **SQLite** | Data modeling, queries, persistence and full CRUD platforms |
+| **Testing & workflow** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" width="32" alt="pytest" /> **pytest** &nbsp; <img src="https://skillicons.dev/icons?i=git" width="32" alt="Git" /> **Git** &nbsp; <img src="https://skillicons.dev/icons?i=github" width="32" alt="GitHub" /> **GitHub** | Automated tests, version control and documented project delivery |
+| **Web & deployment** | <img src="https://skillicons.dev/icons?i=wordpress" width="32" alt="WordPress" /> **WordPress** &nbsp; 🌐 **GitHub Pages** | Websites, portfolios and live demos |
+
+---
+
 ## 🎓 Background
 
 - Bachelor's degree in Education, Computer Science major, from Universidad de Carabobo
