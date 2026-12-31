@@ -45,6 +45,12 @@ Developer specialized in **Python** for web applications and data-driven platfor
 
 ---
 
+## ◐ Latest project
+
+**[CuentaClara — Expense Accounting](https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-31-cuentaclara-expense-accounting)** — Python · Flask · SQLite expense tracker with a monthly dashboard, exact-cent CRUD, category budgets, CSV export, a JSON API and pytest tests verified in GitHub Actions. **[▶ Live demo](https://wilmerprada.github.io/cuentaclara/)**
+
+---
+
 ## ⭐ Star project
 
 <div align="center">
