@@ -6,6 +6,7 @@
 <a href="https://www.linkedin.com/in/wilmer-prada"><img src="https://img.shields.io/badge/LinkedIn-Wilmer%20Prada-0A66C2?style=for-the-badge&labelColor=0F172A&logo=linkedin&logoColor=white" alt="LinkedIn" height="38" /></a>
 <a href="https://wilmerprada.github.io/"><img src="https://img.shields.io/badge/Website-Portfolio-2EA44F?style=for-the-badge&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Website" height="38" /></a>
 <a href="https://wilmerprada.github.io/disenos-web/"><img src="https://img.shields.io/badge/Live%20Demo-disenos--web-2EA44F?style=for-the-badge&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Live Demo disenos-web" height="38" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2EA44F&center=true&vCenter=true&width=650&lines=Hola%2C+soy+Wilmer+Prada;Python+Developer;Web+Designer+en+Madrid;Automatizaci%C3%B3n+%7C+APIs+%7C+Datos" alt="Texto animado: Hola, soy Wilmer Prada — Python Developer — Web Designer en Madrid" />
 <a href="https://wilmerprada.github.io/proyectos-web/"><img src="https://img.shields.io/badge/Live%20Demo-proyectos--web-2EA44F?style=for-the-badge&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Live Demo proyectos-web" height="38" /></a>
 
 </div>
@@ -130,5 +131,17 @@ I'm focused on **Python backend & full stack** development — APIs, data platfo
 <div align="center">
 
 © 2026 Wilmer Prada. All rights reserved.
+
+</div>
+
+
+## 📊 Estadísticas de GitHub
+
+<div align="center">
+
+<img src="https://github-readme-stats-fast.vercel.app/api?username=WilmerPrada&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub de Wilmer Prada" height="165" />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=WilmerPrada&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados por Wilmer Prada" height="165" />
+
+<img src="https://streak-stats.demolab.com/?user=WilmerPrada&theme=tokyonight&hide_border=true" alt="Racha de contribuciones de Wilmer Prada" />
 
 </div>
