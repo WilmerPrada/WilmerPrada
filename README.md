@@ -136,6 +136,24 @@ The tools I reach for most often to build, test and ship web applications:
 
 I'm focused on **Python backend & full stack** development — APIs, data platforms and automation — and on building a public portfolio with daily projects.
 
+## 💼 What I can build for you
+
+| Service | What you get |
+| --- | --- |
+| 🐍 **Python APIs & backends** | FastAPI services with JWT authentication, SQL persistence, tests and OpenAPI documentation |
+| 🌐 **Responsive websites** | Fast, accessible HTML/CSS/JavaScript sites and landing pages that look great on any device |
+| ⚙️ **Automation & data tools** | Scripts and dashboards that remove repetitive work and turn data into clear decisions |
+| 📚 **Technical content** | Practical courses, guides and documentation that make complex topics easy to learn |
+
+<p align="center">
+  <a href="https://github.com/WilmerPrada?tab=repositories"><img src="https://img.shields.io/github/stars/WilmerPrada?style=for-the-badge&logo=github&label=Total%20stars&color=8b5cf6" alt="Total GitHub stars" /></a>
+  <a href="mailto:wilmer.prada2005@gmail.com?subject=Project%20inquiry%20—%20via%20GitHub"><img src="https://img.shields.io/badge/Start%20a%20project-Email%20me-2EA44F?style=for-the-badge&logo=gmail&logoColor=white" alt="Start a project by email" /></a>
+</p>
+
+> 📬 **Have a project in mind?** Tell me what you want to build, your timeline and your goal — I'll reply with a clear, honest plan.
+
+---
+
 ## 🤝 Connect with me
 
 - 💼 LinkedIn: [linkedin.com/in/wilmer-prada](https://www.linkedin.com/in/wilmer-prada)
