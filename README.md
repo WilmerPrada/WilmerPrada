@@ -31,7 +31,7 @@ Developer specialized in **Python** for web applications and data-driven platfor
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=WilmerPrada&theme=tokyo-night&hide_border=true&area=true&custom_title=Wilmer%27s%20Contribution%20Activity" alt="Animated graph of Wilmer Prada's GitHub contribution activity" width="99%" />
 
 <img src="https://github-readme-stats-fast.vercel.app/api?username=WilmerPrada&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&card_width=420&disable_animations=false" alt="Wilmer Prada's GitHub stats" width="414" height="215" />
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=WilmerPrada&layout=donut&theme=tokyonight&hide_border=true&card_width=420&disable_animations=false" alt="Wilmer Prada's most used languages" width="414" height="215" />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=WilmerPrada&layout=compact&theme=tokyonight&hide_border=true&card_width=420&disable_animations=false" alt="Wilmer Prada's most used languages" width="414" height="215" />
 
 <img src="https://streak-stats.demolab.com/?user=WilmerPrada&theme=tokyonight&hide_border=true" alt="Wilmer Prada's GitHub contribution streak" width="488" height="215" /> <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=WilmerPrada&theme=tokyonight&utcOffset=1" alt="Wilmer Prada's productive hours" width="340" height="215" />
 
