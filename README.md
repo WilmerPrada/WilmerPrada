@@ -5,17 +5,43 @@
 <a href="https://github.com/WilmerPrada"><img src="https://img.shields.io/badge/GitHub-WilmerPrada-181717?style=for-the-badge&labelColor=0F172A&logo=github&logoColor=white" alt="GitHub" height="38" /></a>
 <a href="https://www.linkedin.com/in/wilmer-prada"><img src="https://img.shields.io/badge/LinkedIn-Wilmer%20Prada-0A66C2?style=for-the-badge&labelColor=0F172A&logo=linkedin&logoColor=white" alt="LinkedIn" height="38" /></a>
 <a href="https://wilmerprada.github.io/"><img src="https://img.shields.io/badge/Website-Portfolio-2EA44F?style=for-the-badge&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Website" height="38" /></a>
-<a href="https://wilmerprada.github.io/disenos-web/"><img src="https://img.shields.io/badge/Live%20Demo-disenos--web-2EA44F?style=for-the-badge&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Live Demo disenos-web" height="38" /></a>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2EA44F&center=true&vCenter=true&width=650&lines=Hola%2C+soy+Wilmer+Prada;Python+Developer;Web+Designer+en+Madrid;Automatizaci%C3%B3n+%7C+APIs+%7C+Datos" alt="Texto animado: Hola, soy Wilmer Prada — Python Developer — Web Designer en Madrid" />
-<a href="https://wilmerprada.github.io/proyectos-web/"><img src="https://img.shields.io/badge/Live%20Demo-proyectos--web-2EA44F?style=for-the-badge&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Live Demo proyectos-web" height="38" /></a>
+<a href="https://wilmerprada.github.io/disenos-web/"><img src="https://img.shields.io/badge/Live%20Demo-Design%20Showcase-2EA44F?style=for-the-badge&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Live Demo: design showcase" height="38" /></a>
+<a href="https://wilmerprada.github.io/proyectos-web/"><img src="https://img.shields.io/badge/Live%20Demo-Web%20Projects-2EA44F?style=for-the-badge&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Live Demo: web projects" height="38" /></a>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=2EA44F&center=true&vCenter=true&width=760&lines=Hi%2C+I%27m+Wilmer+Prada+%F0%9F%91%8B;Python+Developer+%7C+Backend+%26+Full+Stack;Web+Designer+based+in+Madrid;Automation+%7C+APIs+%7C+Data+Platforms;I+build+and+ship+new+projects+every+day+%F0%9F%9A%80" alt="Animated typing: Hi, I'm Wilmer Prada — Python Developer, Backend and Full Stack, Web Designer based in Madrid" />
+
+<img src="https://komarev.com/ghpvc/?username=WilmerPrada&label=Profile%20views&color=2EA44F&style=flat" alt="Profile views counter" />
+<img src="https://img.shields.io/github/followers/WilmerPrada?label=Followers&style=flat&color=0F172A&logo=github" alt="GitHub followers" />
+<img src="https://img.shields.io/badge/Open%20to-Collaboration-2EA44F?style=flat&labelColor=0F172A" alt="Open to collaboration" />
 
 </div>
 
 # Hi, I'm Wilmer Prada 👋
 
-## Python Developer · Backend & Full Stack · Madrid
+## Python Developer · Backend & Full Stack · Madrid, Spain
 
 Developer specialized in **Python** for web applications and data-driven platforms: APIs, server-side logic, databases and automation. I combine that specialty with experience in WordPress, ICT administration and computer science teaching, which gives me a complete view: from the backend to deployment and support.
+
+---
+
+## 📈 GitHub in motion
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=WilmerPrada&theme=tokyo-night&hide_border=true&area=true&custom_title=Wilmer%27s%20Contribution%20Activity" alt="Animated graph of Wilmer Prada's GitHub contribution activity" width="100%" />
+
+<img src="https://github-readme-stats-fast.vercel.app/api?username=WilmerPrada&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Wilmer Prada's GitHub stats" height="165" />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=WilmerPrada&layout=compact&theme=tokyonight&hide_border=true" alt="Wilmer Prada's most used languages" height="165" />
+
+<img src="https://streak-stats.demolab.com/?user=WilmerPrada&theme=tokyonight&hide_border=true" alt="Wilmer Prada's GitHub contribution streak" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WilmerPrada/WilmerPrada/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WilmerPrada/WilmerPrada/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated snake moving across Wilmer Prada's GitHub contribution grid" src="https://raw.githubusercontent.com/WilmerPrada/WilmerPrada/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+</div>
 
 ---
 
@@ -74,17 +100,9 @@ I publish new projects every day: mostly Python, including short database platfo
 
 ## 🛠️ Tech stack
 
-<div align="left">
+<div align="center">
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" height="26" />
-<img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" alt="Flask" height="26" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" height="26" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQLite" height="26" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" height="26" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" height="26" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3" height="26" />
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" alt="Bootstrap" height="26" />
-<img src="https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white" alt="WordPress" height="26" />
+<img src="https://skillicons.dev/icons?i=python,flask,fastapi,sqlite,js,html,css,bootstrap,wordpress,git,github&perline=11" alt="Tech stack icons: Python, Flask, FastAPI, SQLite, JavaScript, HTML, CSS, Bootstrap, WordPress, Git and GitHub" />
 
 </div>
 
@@ -126,22 +144,10 @@ I'm focused on **Python backend & full stack** development — APIs, data platfo
 - 🌐 Live websites: [wilmerprada.github.io/proyectos-web](https://wilmerprada.github.io/proyectos-web/)
 - 🌐 Website / Portfolio: [wilmerprada.github.io](https://wilmerprada.github.io/)
 
----
-
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2EA44F&height=120&section=footer&animation=fadeIn" alt="Animated wave footer" width="100%" />
 
 © 2026 Wilmer Prada. All rights reserved.
-
-</div>
-
-
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-
-<img src="https://github-readme-stats-fast.vercel.app/api?username=WilmerPrada&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub de Wilmer Prada" height="165" />
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=WilmerPrada&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados por Wilmer Prada" height="165" />
-
-<img src="https://streak-stats.demolab.com/?user=WilmerPrada&theme=tokyonight&hide_border=true" alt="Racha de contribuciones de Wilmer Prada" />
 
 </div>
