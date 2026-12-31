@@ -102,7 +102,7 @@ I publish new projects every day: mostly Python, including short database platfo
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,flask,fastapi,sqlite,js,html,css,bootstrap,wordpress,git,github&perline=11" alt="Tech stack icons: Python, Flask, FastAPI, SQLite, JavaScript, HTML, CSS, Bootstrap, WordPress, Git and GitHub" />
+<img src="https://github.com/Babamosie333/Demo-Readme/blob/main/assets/gifs/python.gif?raw=true" width="64" height="64" alt="Python" title="Python" /> <img src="https://github.com/Babamosie333/Demo-Readme/blob/main/assets/gifs/html.gif?raw=true" width="64" height="64" alt="HTML5" title="HTML5" /> <img src="https://github.com/Babamosie333/Demo-Readme/blob/main/assets/gifs/css.gif?raw=true" width="64" height="64" alt="CSS3" title="CSS3" /> <img src="https://github.com/Babamosie333/Demo-Readme/blob/main/assets/gifs/js.gif?raw=true" width="64" height="64" alt="JavaScript" title="JavaScript" /> <img src="https://github.com/Babamosie333/Demo-Readme/blob/main/assets/gifs/bootstrap.gif?raw=true" width="64" height="64" alt="Bootstrap" title="Bootstrap" /> <img src="https://github.com/Babamosie333/Demo-Readme/blob/main/assets/gifs/git.gif?raw=true" width="64" height="64" alt="Git" title="Git" /> <img src="https://github.com/Babamosie333/Demo-Readme/blob/main/assets/gifs/vscode.gif?raw=true" width="64" height="64" alt="VS Code" title="VS Code" />
 
 </div>
 
