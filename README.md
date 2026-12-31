@@ -36,9 +36,9 @@ Developer specialized in **Python** for web applications and data-driven platfor
 <img src="https://streak-stats.demolab.com/?user=WilmerPrada&theme=tokyonight&hide_border=true" alt="Wilmer Prada's GitHub contribution streak" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WilmerPrada/WilmerPrada/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WilmerPrada/WilmerPrada/output/github-contribution-grid-snake.svg" />
-  <img alt="Animated snake moving across Wilmer Prada's GitHub contribution grid" src="https://raw.githubusercontent.com/WilmerPrada/WilmerPrada/output/github-contribution-grid-snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WilmerPrada/WilmerPrada/output/github-contribution-grid-snake-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WilmerPrada/WilmerPrada/output/github-contribution-grid-snake.svg?v=2" />
+  <img alt="Animated snake moving across Wilmer Prada's GitHub contribution grid" src="https://raw.githubusercontent.com/WilmerPrada/WilmerPrada/output/github-contribution-grid-snake.svg?v=2" width="100%" />
 </picture>
 
 </div>
