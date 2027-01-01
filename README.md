@@ -4,7 +4,7 @@
 
 <a href="https://github.com/WilmerPrada"><img src="https://img.shields.io/badge/GitHub-WilmerPrada-181717?style=for-the-badge&labelColor=0F172A&logo=github&logoColor=white" alt="GitHub" height="38" /></a>
 <a href="https://www.linkedin.com/in/wilmer-prada"><img src="https://img.shields.io/badge/LinkedIn-Wilmer%20Prada-0A66C2?style=for-the-badge&labelColor=0F172A&logo=linkedin&logoColor=white" alt="LinkedIn" height="38" /></a> <a href="https://www.instagram.com/code.programming.dev/"><img src="https://img.shields.io/badge/Instagram-code.programming.dev-E4405F?style=for-the-badge&labelColor=0F172A&logo=instagram&logoColor=white" alt="Instagram: code.programming.dev" height="38" /></a>
-<a href="https://wilmerprada.github.io/proyectos-web/2027-01-01-web-quote-calculator/?v=20270101-placeholder"><img src="https://img.shields.io/badge/Get%20a%20Quote-Website%20Calculator-FF6B35?style=for-the-badge&labelColor=0F172A&logo=calculator&logoColor=white" alt="Get a quote: website calculator" height="38" /></a>
+<a href="https://wilmerprada.github.io/proyectos-web/2027-01-01-web-quote-calculator/?v=20270101-placeholder"><img src="https://img.shields.io/badge/Calculadora-FF6B35?style=for-the-badge&labelColor=0F172A&logo=calculator&logoColor=white" alt="Calculadora" height="38" /></a>
 <a href="https://wilmerprada.github.io/"><img src="https://img.shields.io/badge/Website-Portfolio-2EA44F?style=for-the-badge&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Website" height="38" /></a>
 <a href="https://wilmerprada.github.io/disenos-web/"><img src="https://img.shields.io/badge/Live%20Demo-Design%20Showcase-2EA44F?style=for-the-badge&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Live Demo: design showcase" height="38" /></a>
 <a href="https://wilmerprada.github.io/proyectos-web/"><img src="https://img.shields.io/badge/Live%20Demo-Web%20Projects-2EA44F?style=for-the-badge&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Live Demo: web projects" height="38" /></a>
@@ -17,9 +17,9 @@
 
 </div>
 
-## 💰 Get your website quote
+## Calculadora
 
-**[🧮 Calculate your website budget →](https://wilmerprada.github.io/proyectos-web/2027-01-01-web-quote-calculator/?v=20270101-placeholder)** — packages, SiteGround hosting, domain and extras in English/Spanish. Send your request in one click.
+**[Calculadora](https://wilmerprada.github.io/proyectos-web/2027-01-01-web-quote-calculator/?v=20270101-placeholder)** — packages, SiteGround hosting, domain and extras in English/Spanish. Send your request in one click.
 
 # Hi, I'm Wilmer Prada 👋
 
