@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="215" viewBox="0 0 495 215" role="img" aria-label="WilmerPrada's GitHub Stats"><style>
+text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#c0caf5}
+.title{font-size:17px;font-weight:700;fill:#7aa2f7}
+.label{font-size:13px}.value{font-size:14px;font-weight:700}.muted{font-size:11px;fill:#565f89}
+.draw{stroke-dasharray:1400;animation:draw 7s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:1400}45%{stroke-dashoffset:0}80%{stroke-dashoffset:0}100%{stroke-dashoffset:-1400}}
+.area{animation:fade 7s ease-in-out infinite}
+@keyframes fade{0%,100%{opacity:.05}45%,80%{opacity:.28}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.45);opacity:.55}}
+.bar{transform-box:fill-box;transform-origin:left center;animation:grow 5s ease-in-out infinite}
+@keyframes grow{0%{transform:scaleX(0)}55%,85%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.float{animation:float 3.5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+</style><rect width="495" height="215" rx="10" fill="#1a1b27"/><text class="title" x="25" y="34">WilmerPrada's GitHub Stats</text><circle class="pulse" style="animation-delay:0.00s" cx="38" cy="62" r="4" fill="#9ece6a"/><text class="label" x="55" y="67">Total Stars Earned:</text><text class="value" x="285" y="67">0</text><circle class="pulse" style="animation-delay:0.25s" cx="38" cy="86" r="4" fill="#9ece6a"/><text class="label" x="55" y="91">Total Commits (last year):</text><text class="value" x="285" y="91">183</text><circle class="pulse" style="animation-delay:0.50s" cx="38" cy="110" r="4" fill="#9ece6a"/><text class="label" x="55" y="115">Total PRs:</text><text class="value" x="285" y="115">28</text><circle class="pulse" style="animation-delay:0.75s" cx="38" cy="134" r="4" fill="#9ece6a"/><text class="label" x="55" y="139">Total Issues:</text><text class="value" x="285" y="139">0</text><circle class="pulse" style="animation-delay:1.00s" cx="38" cy="158" r="4" fill="#9ece6a"/><text class="label" x="55" y="163">Followers:</text><text class="value" x="285" y="163">2</text><circle class="pulse" style="animation-delay:1.25s" cx="38" cy="182" r="4" fill="#9ece6a"/><text class="label" x="55" y="187">Repositories:</text><text class="value" x="285" y="187">9</text><circle class="spin" cx="415" cy="118" r="46" fill="none" stroke="#7aa2f7" stroke-width="7" stroke-dasharray="70 220" stroke-linecap="round"/><circle cx="415" cy="118" r="46" fill="none" stroke="#292e42" stroke-width="7"/><text class="value" x="415" y="116" text-anchor="middle">253</text><text class="muted" x="415" y="134" text-anchor="middle">contrib.</text></svg>
