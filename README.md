@@ -3,7 +3,7 @@
 <img src="./banner.svg" alt="Wilmer Prada — Python Developer and Web Designer based in Madrid" width="100%" />
 
 <a href="https://github.com/WilmerPrada"><img src="https://img.shields.io/badge/GitHub-WilmerPrada-181717?style=for-the-badge&labelColor=0F172A&logo=github&logoColor=white" alt="GitHub" height="38" /></a>
-<a href="https://www.linkedin.com/in/wilmer-prada"><img src="https://img.shields.io/badge/LinkedIn-Wilmer%20Prada-0A66C2?style=for-the-badge&labelColor=0F172A&logo=linkedin&logoColor=white" alt="LinkedIn" height="38" /></a>
+<a href="https://www.linkedin.com/in/wilmer-prada"><img src="https://img.shields.io/badge/LinkedIn-Wilmer%20Prada-0A66C2?style=for-the-badge&labelColor=0F172A&logo=linkedin&logoColor=white" alt="LinkedIn" height="38" /></a> <a href="https://www.instagram.com/code.programming.dev/"><img src="https://img.shields.io/badge/Instagram-code.programming.dev-E4405F?style=for-the-badge&labelColor=0F172A&logo=instagram&logoColor=white" alt="Instagram: code.programming.dev" height="38" /></a>
 <a href="https://wilmerprada.github.io/"><img src="https://img.shields.io/badge/Website-Portfolio-2EA44F?style=for-the-badge&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Website" height="38" /></a>
 <a href="https://wilmerprada.github.io/disenos-web/"><img src="https://img.shields.io/badge/Live%20Demo-Design%20Showcase-2EA44F?style=for-the-badge&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Live Demo: design showcase" height="38" /></a>
 <a href="https://wilmerprada.github.io/proyectos-web/"><img src="https://img.shields.io/badge/Live%20Demo-Web%20Projects-2EA44F?style=for-the-badge&labelColor=0F172A&logo=githubpages&logoColor=white" alt="Live Demo: web projects" height="38" /></a>
@@ -163,6 +163,7 @@ I'm focused on **Python backend & full stack** development — APIs, data platfo
 ## 🤝 Connect with me
 
 - 💼 LinkedIn: [linkedin.com/in/wilmer-prada](https://www.linkedin.com/in/wilmer-prada)
+- 📸 Instagram: [@code.programming.dev](https://www.instagram.com/code.programming.dev/)
 - 💻 GitHub: [github.com/WilmerPrada](https://github.com/WilmerPrada)
 - 🎨 Live showcase: [wilmerprada.github.io/disenos-web](https://wilmerprada.github.io/disenos-web/)
 - 🌐 Live websites: [wilmerprada.github.io/proyectos-web](https://wilmerprada.github.io/proyectos-web/)
