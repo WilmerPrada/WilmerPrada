@@ -1,7 +1,7 @@
 """Genera gráficas SVG del perfil con animación en bucle infinito.
 
-Los datos vienen de la API GraphQL de GitHub; un workflow de Actions
-vuelve a ejecutar este script a diario para que no queden desactualizados.
+Los datos vienen de la API de GitHub; un workflow de Actions vuelve a
+ejecutar este script a diario para que no queden desactualizados.
 """
 import json
 import os
@@ -96,9 +96,9 @@ def stats(user, total_contrib):
         f'<text class="value" x="285" y="{67 + i * 24}">{value}</text>'
         for i, (name, value) in enumerate(rows))
     body += (
+        f'<circle cx="415" cy="118" r="46" fill="none" stroke="#292e42" stroke-width="7"/>'
         f'<circle class="spin" cx="415" cy="118" r="46" fill="none" stroke="{ACCENT}" '
         f'stroke-width="7" stroke-dasharray="70 220" stroke-linecap="round"/>'
-        f'<circle cx="415" cy="118" r="46" fill="none" stroke="#292e42" stroke-width="7"/>'
         f'<text class="value" x="415" y="116" text-anchor="middle">{total_contrib}</text>'
         f'<text class="muted" x="415" y="134" text-anchor="middle">contrib.</text>')
     return card(495, 215, f"{USER}'s GitHub Stats", body)
@@ -153,6 +153,38 @@ def streak(days, total):
     return card(545, 195, "GitHub Streak", body)
 
 
+def productive():
+    hours = Counter()
+    for page in (1, 2, 3):
+        req = urllib.request.Request(
+            f"https://api.github.com/users/{USER}/events/public?per_page=100&page={page}",
+            headers={"Authorization": f"Bearer {TOKEN}", "Accept": "application/vnd.github+json"})
+        with urllib.request.urlopen(req) as resp:
+            events = json.load(resp)
+        if not isinstance(events, list) or not events:
+            break
+        for event in events:
+            if event.get("type") == "PushEvent":
+                commits = len(event.get("payload", {}).get("commits", [])) or 1
+                hours[int(event["created_at"][11:13])] += commits
+    groups = [("🌅 Morning", range(6, 12), "#e0af68"),
+              ("☀️ Afternoon", range(12, 18), "#9ece6a"),
+              ("🌆 Evening", range(18, 24), "#bb9af7"),
+              ("🌙 Night", range(0, 6), "#7aa2f7")]
+    total = sum(hours.values()) or 1
+    body = '<text class="muted" x="330" y="34">commits by hour (UTC)</text>'
+    for i, (name, span, color) in enumerate(groups):
+        pct = sum(hours[h] for h in span) / total * 100
+        y = 58 + i * 32
+        body += (
+            f'<text class="label" x="25" y="{y + 13}">{name}</text>'
+            f'<rect x="150" y="{y}" width="235" height="14" rx="7" fill="#292e42"/>'
+            f'<rect class="bar" style="animation-delay:{i * 0.35:.2f}s" x="150" y="{y}" '
+            f'width="{max(235 * pct / 100, 8):.0f}" height="14" rx="7" fill="{color}"/>'
+            f'<text class="value" x="400" y="{y + 13}">{pct:.1f}%</text>')
+    return card(495, 195, "Productive Hours", body)
+
+
 def main():
     user = fetch()
     cal = user["contributionsCollection"]["contributionCalendar"]
@@ -164,6 +196,7 @@ def main():
         "assets/github-stats.svg": stats(user, cal["totalContributions"]),
         "assets/top-languages.svg": languages(user),
         "assets/streak.svg": streak(days, cal["totalContributions"]),
+        "assets/productive-hours.svg": productive(),
     }
     for path, content in files.items():
         with open(path, "w", encoding="utf-8") as fh:
