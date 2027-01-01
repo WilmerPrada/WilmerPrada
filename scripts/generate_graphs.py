@@ -151,26 +151,27 @@ def streak(days, total):
         # Los tres círculos se mueven en bucle continuo, cada uno con su
         # ritmo y fase para que nunca queden sincronizados ni estáticos:
         # arco exterior girando, arco interior en sentido contrario y un
-        # punto orbitando con pulso sobre el anillo.
+        # punto orbitando con pulso sobre el anillo. El círculo termina en
+        # y=142 y las etiquetas van debajo (y=164/182), sin solaparse.
         body += (
-            f'<circle cx="{x}" cy="105" r="52" fill="none" stroke="#292e42" stroke-width="5"/>'
+            f'<circle cx="{x}" cy="96" r="46" fill="none" stroke="#292e42" stroke-width="5"/>'
             f'<circle class="spin" style="animation-duration:{8 + i * 1.7:.1f}s;'
-            f'animation-delay:{-i * 2.7:.1f}s" cx="{x}" cy="105" r="52" fill="none" '
-            f'stroke="{color}" stroke-width="5" stroke-dasharray="86 241" stroke-linecap="round"/>'
+            f'animation-delay:{-i * 2.7:.1f}s" cx="{x}" cy="96" r="46" fill="none" '
+            f'stroke="{color}" stroke-width="5" stroke-dasharray="76 213" stroke-linecap="round"/>'
             f'<circle class="spin-rev" style="animation-duration:{6.5 + i * 1.3:.1f}s;'
-            f'animation-delay:{-i * 1.9:.1f}s" cx="{x}" cy="105" r="43" fill="none" '
-            f'stroke="{color}" stroke-width="3" stroke-dasharray="42 228" '
+            f'animation-delay:{-i * 1.9:.1f}s" cx="{x}" cy="96" r="38" fill="none" '
+            f'stroke="{color}" stroke-width="3" stroke-dasharray="37 202" '
             f'stroke-linecap="round" opacity=".45"/>'
             f'<g class="orbit" style="animation-duration:{6 + i * 1.4:.1f}s;'
             f'animation-delay:{-i * 2.1:.1f}s">'
-            f'<circle cx="{x}" cy="105" r="52" fill="none" stroke="transparent"/>'
+            f'<circle cx="{x}" cy="96" r="46" fill="none" stroke="transparent"/>'
             f'<circle class="pulse" style="animation-delay:{i * 0.4:.1f}s" '
-            f'cx="{x}" cy="53" r="4.5" fill="{color}"/></g>')
+            f'cx="{x}" cy="50" r="4.5" fill="{color}"/></g>')
         if i == 1:
-            body += f'<text class="float" x="{x}" y="62" text-anchor="middle" font-size="26">🔥</text>'
-        body += (f'<text class="value" x="{x}" y="118" text-anchor="middle" font-size="30">{value}</text>'
-                 f'<text class="label" x="{x}" y="150" text-anchor="middle">{name}</text>'
-                 f'<text class="muted" x="{x}" y="170" text-anchor="middle">{sub}</text>')
+            body += f'<text class="float" x="{x}" y="72" text-anchor="middle" font-size="22">🔥</text>'
+        body += (f'<text class="value" x="{x}" y="110" text-anchor="middle" font-size="28">{value}</text>'
+                 f'<text class="label" x="{x}" y="164" text-anchor="middle">{name}</text>'
+                 f'<text class="muted" x="{x}" y="182" text-anchor="middle">{sub}</text>')
     return card(545, 195, "GitHub Streak", body)
 
 
