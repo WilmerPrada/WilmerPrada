@@ -16,8 +16,6 @@
 
 </div>
 
-# Hi, I'm Wilmer Prada 👋
-
 ## Python Developer · Backend & Full Stack · Madrid, Spain
 
 Developer specialized in **Python** for web applications and data-driven platforms: APIs, server-side logic, databases and automation. I combine that specialty with experience in WordPress, ICT administration and computer science teaching, which gives me a complete view: from the backend to deployment and support.
