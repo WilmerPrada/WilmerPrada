@@ -27,6 +27,9 @@ text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#c0caf5}
 @keyframes grow{0%{transform:scaleX(0)}55%,85%{transform:scaleX(1)}100%{transform:scaleX(0)}}
 .spin{transform-box:fill-box;transform-origin:center;animation:spin 9s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
+.spin-rev{transform-box:fill-box;transform-origin:center;animation:spin-rev 7s linear infinite}
+@keyframes spin-rev{to{transform:rotate(-360deg)}}
+.orbit{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
 .float{animation:float 3.5s ease-in-out infinite}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
 """
@@ -140,13 +143,31 @@ def streak(days, total):
     cols = [("Total Contributions", total, days[0]["date"] + " – " + days[-1]["date"]),
             ("Current Streak", current, "days"),
             ("Longest Streak", longest, "days")]
+    colors = ["#7aa2f7", "#f7768e", "#9ece6a"]
     body = ""
     for i, (name, value, sub) in enumerate(cols):
         x = 95 + i * 175
+        color = colors[i]
+        # Los tres círculos se mueven en bucle continuo, cada uno con su
+        # ritmo y fase para que nunca queden sincronizados ni estáticos:
+        # arco exterior girando, arco interior en sentido contrario y un
+        # punto orbitando con pulso sobre el anillo.
+        body += (
+            f'<circle cx="{x}" cy="105" r="52" fill="none" stroke="#292e42" stroke-width="5"/>'
+            f'<circle class="spin" style="animation-duration:{8 + i * 1.7:.1f}s;'
+            f'animation-delay:{-i * 2.7:.1f}s" cx="{x}" cy="105" r="52" fill="none" '
+            f'stroke="{color}" stroke-width="5" stroke-dasharray="86 241" stroke-linecap="round"/>'
+            f'<circle class="spin-rev" style="animation-duration:{6.5 + i * 1.3:.1f}s;'
+            f'animation-delay:{-i * 1.9:.1f}s" cx="{x}" cy="105" r="43" fill="none" '
+            f'stroke="{color}" stroke-width="3" stroke-dasharray="42 228" '
+            f'stroke-linecap="round" opacity=".45"/>'
+            f'<g class="orbit" style="animation-duration:{6 + i * 1.4:.1f}s;'
+            f'animation-delay:{-i * 2.1:.1f}s">'
+            f'<circle cx="{x}" cy="105" r="52" fill="none" stroke="transparent"/>'
+            f'<circle class="pulse" style="animation-delay:{i * 0.4:.1f}s" '
+            f'cx="{x}" cy="53" r="4.5" fill="{color}"/></g>')
         if i == 1:
-            body += (f'<circle class="spin" cx="{x}" cy="105" r="52" fill="none" stroke="#f7768e" '
-                     f'stroke-width="5" stroke-dasharray="55 272" stroke-linecap="round"/>'
-                     f'<text class="float" x="{x}" y="62" text-anchor="middle" font-size="26">🔥</text>')
+            body += f'<text class="float" x="{x}" y="62" text-anchor="middle" font-size="26">🔥</text>'
         body += (f'<text class="value" x="{x}" y="118" text-anchor="middle" font-size="30">{value}</text>'
                  f'<text class="label" x="{x}" y="150" text-anchor="middle">{name}</text>'
                  f'<text class="muted" x="{x}" y="170" text-anchor="middle">{sub}</text>')
