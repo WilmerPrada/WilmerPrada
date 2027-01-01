@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Productive Hours"><style>
+text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#c0caf5}
+.title{font-size:17px;font-weight:700;fill:#7aa2f7}
+.label{font-size:13px}.value{font-size:14px;font-weight:700}.muted{font-size:11px;fill:#565f89}
+.draw{stroke-dasharray:1400;animation:draw 7s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:1400}45%{stroke-dashoffset:0}80%{stroke-dashoffset:0}100%{stroke-dashoffset:-1400}}
+.area{animation:fade 7s ease-in-out infinite}
+@keyframes fade{0%,100%{opacity:.05}45%,80%{opacity:.28}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.45);opacity:.55}}
+.bar{transform-box:fill-box;transform-origin:left center;animation:grow 5s ease-in-out infinite}
+@keyframes grow{0%{transform:scaleX(0)}55%,85%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.float{animation:float 3.5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+</style><rect width="495" height="195" rx="10" fill="#1a1b27"/><text class="title" x="25" y="34">Productive Hours</text><text class="muted" x="330" y="34">commits by hour (UTC)</text><text class="label" x="25" y="71">🌅 Morning</text><rect x="150" y="58" width="235" height="14" rx="7" fill="#292e42"/><rect class="bar" style="animation-delay:0.00s" x="150" y="58" width="46" height="14" rx="7" fill="#e0af68"/><text class="value" x="400" y="71">19.6%</text><text class="label" x="25" y="103">☀️ Afternoon</text><rect x="150" y="90" width="235" height="14" rx="7" fill="#292e42"/><rect class="bar" style="animation-delay:0.35s" x="150" y="90" width="80" height="14" rx="7" fill="#9ece6a"/><text class="value" x="400" y="103">33.9%</text><text class="label" x="25" y="135">🌆 Evening</text><rect x="150" y="122" width="235" height="14" rx="7" fill="#292e42"/><rect class="bar" style="animation-delay:0.70s" x="150" y="122" width="80" height="14" rx="7" fill="#bb9af7"/><text class="value" x="400" y="135">33.9%</text><text class="label" x="25" y="167">🌙 Night</text><rect x="150" y="154" width="235" height="14" rx="7" fill="#292e42"/><rect class="bar" style="animation-delay:1.05s" x="150" y="154" width="29" height="14" rx="7" fill="#7aa2f7"/><text class="value" x="400" y="167">12.5%</text></svg>
